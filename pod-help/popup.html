@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>pod-help</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+
+<body>
+  <div class="popup-wrap">
+    <header class="popup-header">
+      <div class="brand">
+        <span class="brand-icon">🎧</span>
+        <div>
+          <h1>pod-help</h1>
+          <p>Live Hard-Word Explainer</p>
+        </div>
+      </div>
+      <span class="badge" id="explained-count-badge">0 words</span>
+    </header>
+
+    <section class="control-card">
+      <div class="row">
+        <div>
+          <div class="label">Auto-Explain Hard Words</div>
+          <div class="sub">Detects & explains hard words on time</div>
+        </div>
+        <label class="switch">
+          <input type="checkbox" id="toggle-listening" />
+          <span class="slider"></span>
+        </label>
+      </div>
+
+      <div class="row">
+        <div>
+          <div class="label">Show YouTube Side Panel</div>
+          <div class="sub">Floating cards beside the video</div>
+        </div>
+        <label class="switch">
+          <input type="checkbox" id="toggle-panel" />
+          <span class="slider"></span>
+        </label>
+      </div>
+
+      <div class="row">
+        <div>
+          <div class="label">Listening Source</div>
+          <div class="sub">YouTube captions or microphone</div>
+        </div>
+        <select id="select-mode" class="select">
+          <option value="auto">YouTube Sync</option>
+          <option value="mic">Live Mic</option>
+        </select>
+      </div>
+
+      <div class="row">
+        <div>
+          <div class="label">Hard-Word Sensitivity</div>
+          <div class="sub">Filter level for automatic detection</div>
+        </div>
+        <select id="select-sensitivity" class="select">
+          <option value="strict">Rare Only</option>
+          <option value="balanced">Balanced</option>
+          <option value="broad">More Words</option>
+        </select>
+      </div>
+    </section>
+
+    <section class="live-words-section">
+      <div class="live-words-header">
+        <h2>Detected Hard Words</h2>
+      </div>
+      <div id="live-words-list" class="live-words-list">
+        <div class="empty-msg">Play any YouTube podcast — hard words and their meanings will appear here and in the video side panel automatically.</div>
+      </div>
+    </section>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+
+</html>
